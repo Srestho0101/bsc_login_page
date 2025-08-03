@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Stark 98 HQ</title>
+  
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}"
+</head>
+
+<body>
+  <main>
+    <section class="Welcome">
+      <h1 style="text-align:center;">Hello, there!</h1>
+      <h1 style="text-align:center;">Welcome to <b>Stark 98 HQ</b></h1>
+      <p>You are requested to login in to enter</p>
+    </section>
+    <section class="form">
+      <form method="POST">
+        <input name="username" placeholder="Username" required><br>
+        <input name="passW" type="password" placeholder="Password" required><br>
+        <input type="submit">
+      </form>
+    </section>
+  </main>
+  
+  
+  <script src="script.js"></script>
+</body>
+</html>

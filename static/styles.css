@@ -1,0 +1,26 @@
+body {
+    background: rgb(239,239,239);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form form input {
+  padding: 10px;
+}
+
+input[type="submit"] {
+    padding: 20px 50px;
+    font-size: 1.3rem;
+    border: none;
+    background: rgb(66,66,66);
+    color: white;
+}
+
+.form form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

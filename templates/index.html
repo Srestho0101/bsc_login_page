@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>HTML 5 Boilerplate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename="styles.css") }}">
+  </head>
+  <body>
+    
+    <main>
+      <section class="welcome">
+        <h1>Hello, {{ name }}!</h1>
+        <h2>Welcome to <b>Stark 98 HQ</b></h2>
+      </section>
+      <section class="login">
+        <p>Please, login here</p>
+        <a href="/login">Login</a>
+      </section>
+    </main>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
